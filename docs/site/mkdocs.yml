@@ -45,6 +45,7 @@ markdown_extensions:
 
 nav:
   - Home: index.md
+  - Repositories: repositories.md
   - Roadmap: roadmap.md
   - Activity: activity.md
   - Getting Started: getting-started.md
